@@ -1,5 +1,14 @@
 # 🎮 Supermodel3-PonMi-Streaming-ffmpeg — Spikeout FE 8-link & WAN streaming
 
+> ## ➡️ This project has moved
+> **Development and new releases are now at [BackPonBeauty/Supermodel3-PonMi](https://github.com/BackPonBeauty/Supermodel3-PonMi).**
+> Newest release: <https://github.com/BackPonBeauty/Supermodel3-PonMi/releases>
+>
+> This repository stays as it is for the releases up to 20261213. It gets no more updates.
+>
+> **このプロジェクトは [BackPonBeauty/Supermodel3-PonMi](https://github.com/BackPonBeauty/Supermodel3-PonMi) に移りました。**
+> 新しいリリースはそちらで公開します。このリポジトリは 20261213 までのリリースの置き場として残し、今後は更新しません。
+
 <img width="1920" height="1080" alt="vlcsnap-2026-11-14-16h07m11s076" src="https://github.com/user-attachments/assets/9f0bce05-759c-4869-9e6d-71a7ff5e107f" />
 <img width="1920" height="1080" alt="vlcsnap-2026-11-14-14h18m37s350" src="https://github.com/user-attachments/assets/e3c38231-1e39-4c26-86ed-c8ce4c81f9ec" />
 
